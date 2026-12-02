@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezxmlinstaller-ls",
     "description": "The eZ XML Installer extension is a plattform to define proccesses for eZ Publish and execute them.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -10,9 +10,10 @@
         }
     ],
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "ezxmlinstaller",
         "ezpublish-legacy-extension-name": "ezxmlinstaller"
     }
 }

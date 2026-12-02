@@ -2,9 +2,9 @@
 <software>
     <metadata>
         <name>eZ XML Installer LS</name>
-        <version>//autogentag//</version>
-        <copyright>Copyright (C) eZ Systems AS. All rights reserved.</copyright>
-        <license>//EZP_LICENSE//</license>
-        <info_url>http://projects.ez.no/ezxmlinstaller</info_url>
+        <version>1.2.2</version>
+        <copyright>Copyright (C) 1998 - 2026 7x &amp; Exponential Foundation. Copyright (C) eZ Systems AS. All rights reserved.</copyright>
+        <license>GNU General Public License v2.0 (or any later version)</license>
+        <info_url>https://github.com/se7enxweb/ezxmlinstaller</info_url>
     </metadata>
 </software>
